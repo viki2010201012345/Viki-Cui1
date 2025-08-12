@@ -1,0 +1,268 @@
+<html>
+
+<head>
+
+
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- content="10; url=file:///Users/tomsmith/Documents/_websites/hiroshima/index_scroll.html" -->
+<!-- 
+References
+1. Al-Saadawi, H. F. T., Das, B., & Das, R. (2024). A systematic review of trimodal affective computing approaches: Text, audio, and visual integration in emotion recognition and sentiment analysis. Expert Systems with Applications, 255, Article 124852. https://doi.org/10.1016/j.eswa.2024.124852
+
+2. Grill, G., & Andalibi, N. (2022). Attitudes and Folk Theories of Data Subjects on Transparency and Accuracy in Emotion Recognition. Proceedings of the ACM on Human-Computer Interaction, 6(CSCW1), Article 78. https://doi.org/10.1145/3512925
+
+3. Pyle, C., Roemmich, K., & Andalibi, N. (2024). U.S. Job-Seekers’ Organizational Justice Perceptions of Emotion AI-Enabled Interviews. Proceedings of the ACM on Human-Computer Interaction, 8(CSCW2), Article 454. https://doi.org/10.1145/3686993
+
+4. Elyamany, N. (2023). Postcyberpunk dystopian cityscape and emotion artificial intelligence: A spatio-cognitive analysis of posthuman representation in Blade Runner 2049 (2017). Convergence: The International Journal of Research into New Media Technologies, 29(5), 1314–1335. https://doi.org/10.1177/13548565221122913
+
+5. Farivar, C. (2024, June 24). This new tech puts AI in touch with your emotions—and yours. The Express Tribune. https://tribune.com.pk/story/2495560/this-new-tech-puts-ai-in-touch-with-your-emotions
+-->
+
+
+
+    <title>WEEK 4</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <script src="java.js" defer></script>
+
+</head>
+
+<body>
+
+   <div class="container" id="page1">
+    <div class="page-title">DAY 0</div>
+  <div class="page1-grid">
+    <div class="image-section">
+      <img src="images/day0.jpeg" alt="Syntra installation" class="install-image">
+      <div class="thought-bubble" id="thoughtBubble" onclick="toggleThought()">......</div>
+      <div class="popup-text" id="popupText">
+        It was like a thought barging in before it had the right to form.
+      </div>
+    </div>
+
+    <div class="text-section">
+      <p>
+        The Syntra chip looked like nothing—just a sliver of transparent glass, smaller than my fingernail.<br><br>
+        The technician slipped it behind my left ear and said, “You’re going to feel more connected than ever before.”<br><br>
+        I laughed nervously. It felt like something out of a sci-fi novel.<br><br>
+        They told me Syntra doesn’t just translate words—it translates emotion. It’s not about what’s said, but what’s meant.<br><br>
+        And when the chip powered on, something flickered in my mind...
+      </p>
+      <a href="#page2" class="scroll-down">SYNTRA ↓</a>
+    </div>
+  </div>
+</div>
+<div class="container" id="page2">
+  <div class="page2-grid">
+
+    <div class="page2-image">
+      <img src="images/page2.jpeg" alt="Girl looking at phone" class="page2-girl-image">
+      <div class="phone-button" onclick="playVideo()">▶ Watch</div>
+    </div>
+
+    <div class="page2-text">
+  <p>
+    As I left the clinic, there was a soft warmth pulsing behind my ear.<br><br>
+    Everything felt clearer. Calmer. As if the world had been tuned to a better frequency.<br><br>
+    When I got home, I searched for <strong>Syntra</strong> out of curiosity.<br><br>
+    The homepage welcomed me with glowing reviews, glossy testimonials, and a tagline:<br>
+    <em>"Feel what they mean. Say what you truly feel."</em><br><br>
+    It felt like something we’d been waiting for—connection without confusion.<br><br>
+    But something about the stillness in my chest lingered, like a whisper I couldn’t quite hear yet.
+  </p>
+
+  <video id="syntraVideo" class="video-hidden" controls>
+    <source src="video/video1.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+</div>
+
+
+
+  </div>
+</div>
+<div class="container" id="page3">
+  <div class="page3-title">Talk With Them</div>
+
+  <div class="character-grid">
+    <img src="images/boss.jpeg" alt="Boss" onclick="showDialogue('boss')" class="character-img">
+    <img src="images/friend.jpeg" alt="Friend" onclick="showDialogue('friend')" class="character-img">
+    <img src="images/boyfriend.jpeg" alt="Boyfriend" onclick="showDialogue('boyfriend')" class="character-img">
+  </div>
+
+  <div class="dialogue-box" id="dialogueBox">
+    <p id="spokenText"></p>
+    <p id="innerThought" class="hidden"></p>
+    <button onclick="closeDialogue()">✖</button>
+  </div>
+</div>
+<div class="container" id="page4">
+  <div class="page4-content">
+    <p>
+      Today felt almost too easy.<br><br>
+      I could read everyone’s emotions effortlessly, gliding through conversations without a single misunderstanding.<br><br>
+      But people don’t always want to be understood.<br>
+      When my boss frowned and told me to redo the proposal, maybe he wasn’t just being critical—maybe he wanted to project authority, to push me to work harder. Yet the chip filtered away his anger entirely. Could that hurt efficiency? Could that be unfair?<br><br>
+      And what if I met someone I disliked? I might smile politely, masking my irritation, but the chip would betray me, letting them feel my impatience.<br><br>
+      With Syntra, emotions no longer seemed private.<br>
+      The thought unsettled me.<br><br>
+      So I decided to try something: pretend to feel something I didn’t, just to see if the chip could be fooled.
+    </p>
+
+    <a href="#page5" class="scroll-down">Next ↓</a>
+  </div>
+</div>
+
+<div class="container" id="page5">
+  <h2 class="page5-title">Try to Trick the Chip </h2>
+
+  <div class="page5-grid">
+    <div class="card" data-side="left">
+      <img src="images/coffee.jpeg" alt="Coffee Shop" class="card-image">
+      <div class="speech-bubble">“Your latte’s ready! Have a great day!”</div>
+      <div class="eva-bubble">I kept a bright smile, but inside I was restless.</div>
+    </div>
+
+    <div class="card" data-side="right">
+      <img src="images/bar.jpeg" alt="Bar Scene" class="card-image">
+      <div class="speech-bubble">“Can I buy you a drink?”</div>
+      <div class="eva-bubble">No—I’m not comfortable. Why can’t he feel that?</div>
+    </div>
+  </div>
+</div>
+<div class="container" id="page6">
+  <div class="page6-content">
+    <p>I used to think Syntra’s flaw was simple—<br>
+    that it just made it impossible to hide my emotions.</p>
+
+    <p>But now… it’s not that at all.</p>
+
+    <p>Why didn’t the barista notice my impatience?<br>
+    Why did the man at the bar seem completely unaware of my irritation?<br>
+    And why, when my boss was clearly angry with me, could I not feel his anger at all?</p>
+
+    <p>It isn’t just that Syntra exposes feelings.<br>
+    Sometimes, it erases them.</p>
+
+    <p>And if Syntra can choose which emotions to send or block… who’s making that choice—me, or the company?</p>
+
+    <p class="adline">That ad line came back to me: “No misunderstandings. Better communication.”<br>
+    Maybe it really means only the “good” emotions get through,<br>
+    and the “bad” ones are quietly deleted.</p>
+
+    <p><strong>If that’s true—who decides what’s good and what’s bad?</strong></p>
+
+    <a href="#page7" class="scroll-down">Next ↓</a>
+  </div>
+</div>
+<!-- PAGE 7 -->
+<div class="container" id="page7">
+  <div class="tone-grid">
+ 
+    <div class="settings-panel">
+      <h2>Tone Optimization</h2>
+
+      <div class="slider-group">
+        <label>Trust <span id="trustValue">60%</span></label>
+        <input type="range" id="trust" min="0" max="100" value="60">
+      </div>
+
+      <div class="slider-group">
+        <label>Warmth <span id="warmthValue">50%</span></label>
+        <input type="range" id="warmth" min="0" max="100" value="50">
+      </div>
+
+      <div class="slider-group">
+        <label>Authority <span id="authorityValue">40%</span></label>
+        <input type="range" id="authority" min="0" max="100" value="40">
+      </div>
+
+      <div class="slider-group">
+        <label>Harmony <span id="harmonyValue">70%</span></label>
+        <input type="range" id="harmony" min="0" max="100" value="70">
+      </div>
+
+      <a href="#page8" class="scroll-down small">Continue →</a>
+    </div>
+    <div class="tone-copy">
+      <p>That night, I opened Syntra’s settings. The interface was polished, almost friendly—like a lifestyle app, not a neural implant that controlled my emotional reality.</p>
+      <p>One menu caught my eye: <em>Tone Optimization</em>. Beneath it, four quiet sliders: Trust, Warmth, Authority, Harmony.</p>
+      <p>I froze. This wasn’t about translation at all. This was about control.</p>
+      <p>And the questions I’d been avoiding started speaking louder:<br>
+         <strong>Who controls the filter?</strong><br>
+         If “apology” or “confidence” can be auto-enhanced, then who decides what sincerity should feel like?<br>
+         <strong>What gets excluded?</strong><br>
+         If certain emotions, tones—or entire languages—aren’t supported, their nuance doesn’t just get lost. It gets erased.
+      </p>
+    </div>
+  </div>
+</div>
+<div class="container" id="page8">
+  <div class="p8-wrap">
+    <div class="p8-text intro">
+      <p>I went to see Leo.<br>
+      Ever since I got Syntra, I’d felt his apologies more deeply—too deeply.<br>
+      It was as if the chip tuned his remorse to the perfect frequency, smoothing every hesitation, amplifying every softness.</p>
+
+      <p>I wanted to tell him.<br>
+      I wanted to ask if he would take off the chip, just for a while, so we could speak without it.<br>
+      But he shook his head.</p>
+    </div>
+
+    <div class="p8-dialogue">
+      <div class="bubble left">“Why go backwards?” </div>
+      <div class="bubble right">“This is the way things are now. We can finally understand each other perfectly.”</div>
+    </div>
+
+    <div class="p8-text outro">
+      <p>I looked at him, wondering if “perfect” was really what I wanted.</p>
+      <p>I thought to myself:<br>
+      Then what is the meaning of language?<br>
+      Misunderstanding, awkward pauses, hesitation—these are the most beautiful parts of communication.<br>
+      If they are all erased, if everything is made flawless… what’s left?</p>
+    </div>
+
+    <a href="#page9" class="scroll-down">Next ↓</a>
+  </div>
+</div>
+<div id="page9" class="container">
+  <div class="page9-content">
+    <p>I went home, but the word “perfect” followed me like a shadow.</p>
+    <p>Was Leo’s tenderness real, or just an algorithm’s idea of tenderness?</p>
+    <p>I thought about every moment Syntra had “helped” me — smoothing over tension, erasing discomfort, amplifying warmth.</p>
+    <p>How much of my life was mine, and how much belonged to them?</p>
+    <p>I opened the settings. My finger hovered over the power switch.</p>
+    <p><strong>Maybe it was time to find out.</strong></p>
+    <button id="turnOffBtn">Turn Syntra Off</button>
+    
+  </div>
+
+  <div id="blackScreen">
+    <div id="finalText">
+      <p>The true meaning of language is not perfection.</p>
+      <p>It’s the raw, unpolished way we reach for each other —</p>
+      <p>in misunderstandings, in hesitations, in the spaces words can’t fill.</p>
+       <audio id="bgm" src="sound/bgm.mp3" autoplay loop></audio>
+    </div>
+  </div>
+</div>
+
+
+
+ 
+
+
+
+
+
+       
+
+    </body>
+</html>
+
+  
+
+     
+
+    
+  
